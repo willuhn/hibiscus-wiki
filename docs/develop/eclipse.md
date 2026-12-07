@@ -90,16 +90,16 @@ Mit dem Parameter "-f" kann ein abweichendes Arbeitsverzeichnis für Jameica ang
 
 Du solltest nun eine leere Jameica-Instanz ohne installierte Plugins sehen. Dieses Verhalten ist normal. In Jameica können beliebig viele Plugin-Verzeichnisse angegeben werden. Standardmässig ist dies jedoch nur das Verzeichnis "plugins" innerhalb des Jameica-Projektes. Beende daher Jameica wieder und öffne die automatisch angelegte Konfigurations-Datei 
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">Linux</td>
 <td markdown="span">/home/&lt;username>/jameica.test/cfg/de.willuhn.jameica.system.Config.properties</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">Win32</td>
 <td markdown="span">C:\\Dokumente und Einstellungen\\&lt;username>\\jameica.test\\cfg\\de.willuhn.jameica.system.Config.properties</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">MacOS</td>
 <td markdown="span">/Users/&lt;username>/jameica.test/cfg/de.willuhn.jameica.system.Config.properties</td>
 </tr>

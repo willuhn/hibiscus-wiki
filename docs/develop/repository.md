@@ -49,8 +49,8 @@ Das technische Dateiformat ist in dieser [XML-Schema-Datei](http://www.willuhn.d
 <repository ... name="Updates für Jameica-Plugins">
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">name</td>
 <td markdown="span">Bezeichnung des Repositories.</td>
 </tr>
@@ -64,16 +64,16 @@ Das technische Dateiformat ist in dieser [XML-Schema-Datei](http://www.willuhn.d
 </plugins>
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span" style="text-align:left">plugins</td>
 <td markdown="span">Container-Element, welches eine Liste von Plugins enthält. Das Element darf mehrfach vorkommen, falls das Repository mehrere Gruppen von Plugins enthält.</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">name</td>
 <td markdown="span">Optionale Angabe eines Namens für die Gruppe der Plugins.</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">certificate</td>
 <td markdown="span">Optionale Angabe der URL eines PEM/DER-codierten Aussteller-Zertifikates, mit dem die Plugins signiert sind.</td>
 </tr>
@@ -87,12 +87,12 @@ Das technische Dateiformat ist in dieser [XML-Schema-Datei](http://www.willuhn.d
 [...]
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span" style="text-align:left">plugin</td>
 <td markdown="span">Ein einzelnes Plugin</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">url</td>
 <td markdown="span">URL zum Plugin-Verzeichnis. In diesem Verzeichnis muss sich die "plugin.xml" des Plugins befinden.</td>
 </tr>

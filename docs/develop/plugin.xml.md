@@ -95,20 +95,20 @@ Beispiel Hibiscus:
 <plugin name="hibiscus" version="1.7" class="de.willuhn.jameica.hbci.HBCI" shared="true">
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">name</td>
 <td markdown="span">Legt den Namen des Plugins fest. Dieser muss in Jameica eindeutig sein. Er sollte keine Leerzeichen enthalten</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">version</td>
 <td markdown="span">Versionsnummer bestehend aus Major- und Minor-Number.</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">class</td>
 <td markdown="span">"Plugin-Activator". Die hier angegebene Klasse muss von \*de.willuhn.jameica.plugin.AbstractPlugin\* abgeleitet sein. Bei der Initialisierung des Plugins wird eine Instanz erzeugt und die Methode \*init()\* bzw. ggg. \*update()\* oder \*install()\* aufgerufen</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">shared</td>
 <td markdown="span">Legt fest, ob die Klassen dieses Plugins auch für andere Plugins sichtbar sein sollen (Default=true). Wert kann auf "false" gesetzt werden, wenn das Plugin beispielsweise JAR-Bibliotheken mitbringt, welche mit anderen Plugins kollidieren.</td>
 </tr>
@@ -122,16 +122,16 @@ Beispiel Hibiscus:
   <license>GPL - http://www.gnu.org/copyleft/gpl.html</license>
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">description</td>
 <td markdown="span">Optionale Beschreibung des Plugins. Wird z.Bsp. unter Datei→Einstellungen→Installierte Plugins angezeigt</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">homepage</td>
 <td markdown="span">Homepage des Plugins/Herstellers</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">license</td>
 <td markdown="span">Bezeichnung der Lizenz des Plugins</td>
 </tr>
@@ -150,28 +150,28 @@ Der Pluginloader löst Abhängigkeiten zwischen Plugins selbst auf und lädt die
   </requires>
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">requires</td>
 <td markdown="span">Container für die Liste der Abhängigkeiten</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">jameica</td>
 <td markdown="span">Versionsnummer der benötigten Jameica-Version (optional)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">import</td>
 <td markdown="span">Ein benötigtes Plugin</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">plugin</td>
 <td markdown="span">Name des benötigten Plugins. Das ist der Wert des Attributes \*&lt;plugin name=..."\* des benötigten Plugins</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">version</td>
 <td markdown="span">Versionsnummer der benötigten Plugin-Version (optional)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">required</td>
 <td markdown="span">Legt fest, ob die Abhängigkeit erfüllt sein muss oder nicht (default="true"). Ist eine Abhängigkeit mit "required=false" als optional markiert, kann das Plugin auch dann gestartet werden, wenn die Abhängigkeit **nicht** erfüllt ist. Ist das abhängige Plugin jedoch installiert, dann stellt Jameica sicher, dass es **vor** dem Plugin geladen wird.</td>
 </tr>
@@ -197,8 +197,8 @@ Ein elementares Feature von Jameica ist die Möglichkeit, anhand eines vorgegebe
   </classfinder>
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">include</td>
 <td markdown="span">Regulärer Ausdruck für einen Dateinamen/Pfad. Alle dort gefundenen Klassen werden automatisch im Classfinder registriert und können anschliessend durchsucht werden</td>
 </tr>
@@ -218,28 +218,28 @@ Definiert die im Jameica-Menu (unterhalb des Menupunktes "Plugins") anzuzeigende
   </menu>
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">menu</td>
 <td markdown="span">Container für die Menuelemente</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">item</td>
 <td markdown="span">Ein einzelnes Menuelement. Können beliebige verschachtelt werden, um Untermenus zu erzeugen</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">id</td>
 <td markdown="span">Eindeutige ID für diesen Menupunkt für eventuelle Erweiterung mittels Extension-System</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">name</td>
 <td markdown="span">Bezeichnung des Menuelementes</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">action</td>
 <td markdown="span">Name der Java-Klasse, die beim Klick auf das Menuelement ausgelöst wird. Muss das Interface "\*de.willuhn.jameica.gui.Action\* implementieren</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">enabled</td>
 <td markdown="span">Legt fest, ob das Menuelement aktiv oder inaktiv (grau) sein soll. Default: true</td>
 </tr>
@@ -262,40 +262,40 @@ Definiert die im Navigationsbaum (links in Jameica) anzuzeigenden Elemente. Der 
   </navigation>
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">navigation</td>
 <td markdown="span">Container für die Navigations-Elemente</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">item</td>
 <td markdown="span">Ein einzelnes Menuelement. Können beliebige verschachtelt werden, um Untermenus zu erzeugen</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">id</td>
 <td markdown="span">Eindeutige ID für diesen Menupunkt für eventuelle Erweiterung mittels Extension-System</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">name</td>
 <td markdown="span">Bezeichnung des Menuelementes</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">icon-close</td>
 <td markdown="span">Optionale Angabe eines Icons, welches angezeigt wird, wenn der Knoten geschlossen ist</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">icon-open</td>
 <td markdown="span">Optionale Angabe eines Icons, welches angezeigt wird, wenn der Knoten geöffnet ist</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">action</td>
 <td markdown="span">Name der Java-Klasse, die beim Klick auf das Element ausgelöst wird. Muss das Interface "\*de.willuhn.jameica.gui.Action\* implementieren</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">expanded</td>
 <td markdown="span">Optionales Attribut, welches festlegt, ob das Element auf- oder zugeklappt sein soll. Standardmäßig ist es aufgeklappt.</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">enabled</td>
 <td markdown="span">Legt fest, ob das Navigations-Element aktiv oder inaktiv (grau) sein soll. Default: true</td>
 </tr>
@@ -318,32 +318,32 @@ Da Jameica-Services RMI-tauglich sind, können sie auch von eineren Jameica-Inst
   </services>
 ```
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">services</td>
 <td markdown="span">Container für die Liste der Dienste</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">service</td>
 <td markdown="span">Ein einzelner Service</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">name</td>
 <td markdown="span">Eindeutiger Name innerhalb des Plugins. Sollte keine Leerzeichen enthalten</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">depends</td>
 <td markdown="span">Optionale kommaseparierte Liste von Dienstnamen, die zum Start benötigt werden</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">autostart</td>
 <td markdown="span">Legt fest, ob Jameica den Dienst automatisch starten soll</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">class</td>
 <td markdown="span">Name der Java-Klasse oder eines Interfaces, welches \*de.willuhn.datasource.Service\* implementiert. Ist die zugehörige Implementierung dem Classfinder bekannt, wird sie automatisch gefunden</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">share</td>
 <td markdown="span">Legt fest, ob der Dienst im Server-Betrieb via RMI erreichbar sein soll</td>
 </tr>

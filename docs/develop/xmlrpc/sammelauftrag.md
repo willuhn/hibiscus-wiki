@@ -8,54 +8,54 @@ Die Funktionen für Sammel-Überweisungen und -Lastschriften sind identisch, led
 
 ## Schlüssel-Namen des Auftragskopfes { #schluessel-namen_des_auftragskopfes }
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <th markdown="span" style="text-align:left">Bezeichnung</th>
 <th markdown="span" style="text-align:left">Beschreibung</th>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">name</td>
 <td markdown="span">Bezeichnung des Sammelauftrages (Freitext)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">konto</td>
 <td markdown="span" style="text-align:left">ID des Kontos</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">termin</td>
 <td markdown="span" style="text-align:left">Ausführungstermin im Format dd.mm.yyyy</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">batchbook</td>
 <td markdown="span">Legt fest, ob die Buchungen als Einzelaufträge in den Kontoauszügen erscheinen sollen (Werte: null/true/false)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">buchungen</td>
 <td markdown="span" style="text-align:left">Liste der enthaltenden Buchungen (Array)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" colspan="2"></td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" colspan="2">**Schlüssel-Namen der enthaltenen Buchungen**</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">betrag</td>
 <td markdown="span">Betrag der Buchung im Locale-spezifischen Format des Systems</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">blz</td>
 <td markdown="span" style="text-align:left">BIC des Gegenkontos</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">kontonummer</td>
 <td markdown="span" style="text-align:left">IBAN des Gegenkontos</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">name</td>
 <td markdown="span" style="text-align:left">Inhaber-Name des Gegenkontos</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">verwendungszweck</td>
 <td markdown="span" style="text-align:left">Verwendungszweck (Array)</td>
 </tr>

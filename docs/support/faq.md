@@ -64,24 +64,24 @@ Aus Sicherheitsgründen darf sich das Benutzerverzeichnis nicht innerhalb des Pr
 
 Durch den optionalen Startparameter "-f" kann explizit ein abweichendes Verzeichnis (z.Bsp. auf einem USB-Stick) angegeben werden. Startet man Hibiscus also z.Bsp. wie folgt, dann wird als Benutzerverzeichnis das angegebene Verzeichnis gewählt:
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">Windows (32 Bit)</td>
 <td markdown="span" style="text-align:left">jameica-win32.exe -f "D:\\daten\\hibiscus"</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">Windows (64 Bit)</td>
 <td markdown="span" style="text-align:left">jameica-win64.exe -f "D:\\daten\\hibiscus"</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Linux</td>
 <td markdown="span" style="text-align:left">./jameica.sh -f "/media/usbdisk/hibiscus"</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">MacOS (32 Bit)</td>
 <td markdown="span">./jameica-macos.sh -f "/pfad/zum/verzeichnis"</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">MacOS (64 Bit)</td>
 <td markdown="span">./jameica-macos64.sh -f "/pfad/zum/verzeichnis"</td>
 </tr>

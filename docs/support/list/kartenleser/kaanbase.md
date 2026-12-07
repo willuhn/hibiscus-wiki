@@ -166,28 +166,28 @@ $> ~/jameica/jameica-amd64.sh
 
 Eigenschaften des Chipkartenlesers (DDV):
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span" style="text-align:left">Port des Lesers</td>
 <td markdown="span">COM2/USB2</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">CTAPI Treiber</td>
 <td markdown="span">/lib64/libct.so</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Index des Lesers</td>
 <td markdown="span">0</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Index des HBCI Zugangs</td>
 <td markdown="span">1</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">HBCI Version</td>
 <td markdown="span">FinTS 3.0</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Tastertur des PCs verwenden</td>
 <td markdown="span">ja</td>
 </tr>

@@ -56,47 +56,47 @@ Es gibt zwei Arten von Suchbegriffen: <'normaler' Suchbegriff> bzw. &lt;Suchbegr
 
 **Beispiele**
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <th markdown="span" colspan="2" style="text-align:left">Suche über zwei Daten-Feldern hinweg:</th>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">regulärer Ausdruck</td>
 <td markdown="span">`(.*?Finanzamt Hamburg.*?12345.*?EINK\.ST.*?)`</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">findet im Gegenkonto-Inhaber</td>
 <td markdown="span" style="text-align:left">`FINANZAMT HAMBURG`</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">und im Verwendungszweck</td>
 <td markdown="span" style="text-align:left">`12345/11111 EINK.ST 2012`</td>
 </tr>
 </table>
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <th markdown="span" colspan="2" style="text-align:left">Suche nach Text mit Punkt "." und Komma ",":</th>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">regulärer Ausdruck</td>
 <td markdown="span" style="text-align:left">`(.*?DR\. Meier, Zahnarzt, Hamburg.*?)`</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">findet in:</td>
 <td markdown="span" style="text-align:left">`Dr. Meier, Zahnarzt, Hamburg`</td>
 </tr>
 </table>
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <th markdown="span" colspan="2" style="text-align:left">Suche nach Text A oder Text B mit Punkt "." und Leerzeichen " ":</th>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">regulärer Ausdruck</td>
 <td markdown="span">`(.*?mcdonalds.*?|.*?takeaway\.com.*?|.*?burger king.*?)`</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">findet z.B.:</td>
 <td markdown="span">`BELASTUNG 01105 MCDONALDS und PP. TAKEAWAY.COM PAY und BELASTUNG BURGER KING KARLSRUHE`</td>
 </tr>

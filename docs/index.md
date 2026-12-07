@@ -35,45 +35,45 @@ Lies bitte diese [Anleitung](atruvia-migration.md) für die Umstellung.
 
 Die aktuellen Releases sind fett gedruckt.
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <th markdown="span">Release-Datum</th>
 <th markdown="span">Jameica-Version</th>
 <th markdown="span">passende Hibiscus-Versionen</th>
 <th markdown="span" style="text-align:left">passende Java-Version</th>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">2025-07-31</td>
 <td markdown="span" style="text-align:left">Jameica 2.10.5</td>
 <td markdown="span" style="text-align:left">[Hibiscus 2.10.27](hibiscus_2.10.md)</td>
 <td markdown="span" rowspan="6">Java 17 oder höher</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">2025-10-29</td>
 <td markdown="span" style="text-align:left">Jameica 2.12.0</td>
 <td markdown="span" style="text-align:left">[Hibiscus 2.12.0](hibiscus_2.12.md)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">2025-11-20</td>
 <td markdown="span" style="text-align:left">Jameica 2.12.0</td>
 <td markdown="span" style="text-align:left">[Hibiscus 2.12.1](hibiscus_2.12.md)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">2026-01-16</td>
 <td markdown="span" style="text-align:left">Jameica 2.12.0</td>
 <td markdown="span" style="text-align:left">[Hibiscus 2.12.2](hibiscus_2.12.md)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">2026-05-04</td>
 <td markdown="span" style="text-align:left">Jameica 2.12.0</td>
 <td markdown="span" style="text-align:left">[Hibiscus 2.12.3](hibiscus_2.12.md)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">2026-05-05</td>
 <td markdown="span" style="text-align:left">**Jameica 2.12.0**</td>
 <td markdown="span">**[Hibiscus 2.12.4](hibiscus_2.12.md)**</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">n/a</td>
 <td markdown="span">Jameica 2.13 (Nightly-Build)</td>
 <td markdown="span" style="text-align:left">Hibiscus 2.13 (Nightly-Build)</td>
@@ -116,83 +116,83 @@ Die aktuellen Releases sind fett gedruckt.
 
 Diese Liste enthält alle bekannten Plugins. Kennst du weitere Plugins? Dann füge sie doch einfach hinzu ;)
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <th markdown="span" style="text-align:left">Name</th>
 <th markdown="span">benötigt</th>
 <th markdown="span" style="text-align:left">Beschreibung</th>
 <th markdown="span">Links</th>
 </tr>
-<tr>
+<tr markdown>
 <th markdown="span" colspan="4">Plugins</th>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Hibiscus</td>
 <td markdown="span" style="text-align:center"></td>
 <td markdown="span" style="text-align:left">Homebanking-Anwendung für HBCI</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/hibiscus) [Download](https://www.willuhn.de/products/hibiscus/download.php) [Installation](handbuch/sonstiges/install.md)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">JVerein</td>
 <td markdown="span">Hibiscus</td>
 <td markdown="span" style="text-align:left">Vereinsverwaltung</td>
 <td markdown="span">[Homepage](https://openjverein.github.io/) Download über den Jameica-Plugin-Installer [Installation](https://www.jverein.de/wiki/index.php?title=Installation)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">SynTAX</td>
 <td markdown="span">Hibiscus (optional)</td>
 <td markdown="span" style="text-align:left">Finanzbuchhaltung für Selbständige mit SKR03/04 Kontenrahmen</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/syntax) [Download](https://www.willuhn.de/products/syntax/download.php) [Installation](support/install/index.md#installation_zusaetzlicher_plugins)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">DataTransfer</td>
 <td markdown="span">Hibiscus (optional) Webcam für QR-Code-Scan</td>
 <td markdown="span">Hibiscus-Addon; Erstellt autom. Überweisungen per QR-Code oder OCR-Texterkennung</td>
 <td markdown="span">[Homepage](https://github.com/istra711/DataTransfer/) [Download](https://github.com/istra711/DataTransfer/releases/) [Installation](https://github.com/istra711/DataTransfer/blob/master/README.md/)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Depot-Viewer</td>
 <td markdown="span">Hibiscus</td>
 <td markdown="span" style="text-align:left">Hibiscus-Addon zur Anzeige von Depots</td>
 <td markdown="span">[Homepage](https://github.com/littleyoda/hibiscus.depotviewer) Download über den Jameica Plugin-Manager [Installation](https://github.com/littleyoda/hibiscus.depotviewer)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">LY-Tools // hibiscus.ly.reports</td>
 <td markdown="span">Hibiscus</td>
 <td markdown="span">Hibiscus-Addon zur Anzeige von Sankey-Diagrammen sowie selbsterstelten Reports, Bereitstellung einer MCP-Schnittstelle für KI-Systeme und einer Automatisierungsschnittstelle außerdem Duplikationserkennung von Umsätzen</td>
 <td markdown="span">[Homepage](https://github.com/littleyoda/hibiscus.ly.reports) Download über den Jameica Plugin-Manager</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">DocManager</td>
 <td markdown="span">Hibiscus</td>
 <td markdown="span" style="text-align:left">Hibiscus-Addon zum Abruf von Dokumenten</td>
 <td markdown="span">[Homepage](https://github.com/faiteanu/hibiscus.docmanager) Download über den Jameica Plugin-Manager [Installation](https://github.com/faiteanu/hibiscus.docmanager)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">hibiscus.splittransaction</td>
 <td markdown="span">Hibiscus</td>
 <td markdown="span" style="text-align:left">Hibiscus-Addon zum Aufteilen einer Buchung in mehrere Buchungen</td>
 <td markdown="span">[Homepage](https://github.com/ds10git/hibiscus.splittransaction) Download über den Jameica Plugin-Manager [Installation](https://github.com/ds10git/hibiscus.splittransaction)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">hibiscus.paypal</td>
 <td markdown="span">Hibiscus</td>
 <td markdown="span" style="text-align:left">Hibiscus-Addon für Paypal</td>
 <td markdown="span">Download über den Jameica Plugin-Manager [Installation](support/hibiscus.paypal.md)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Energie</td>
 <td markdown="span" style="text-align:center"></td>
 <td markdown="span" style="text-align:left">Verwaltung von Strom-, Gas- und Wasserzählern und deren Abschläge</td>
 <td markdown="span">[https://github.com/christophritterbach/StromWasserGas](https://github.com/christophritterbach/StromWasserGas) Download zum Compilieren</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">jameica.ca</td>
 <td markdown="span" style="text-align:center"></td>
 <td markdown="span" style="text-align:left">Tool zum Erstellen und Verwalten von SSL-Zertifikaten</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/jameica/extensions.php) [Download](https://www.willuhn.de/products/jameica/download_ext.php#nightly) [Installation](support/install/index.md#installation_zusaetzlicher_plugins)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">hibiscus.server</td>
 <td markdown="span">jameica.webadmin, jameica.soap, jameica.xmlrpc, hibiscus.xmlrpc, hibiscus.soap, hibiscus, jameica.sensors</td>
 <td markdown="span">Hibiscus Payment-Server</td>
@@ -202,53 +202,53 @@ Diese Liste enthält alle bekannten Plugins. Kennst du weitere Plugins? Dann fü
 
 Übersicht über Erweiterungen für Hibiscus, die es ermöglichen Nicht-Fints/HBCI-Konten abzurufen: [Unterstützte Banken via Scripting bzw. Hibiscus-Addons](support/list/banken/scripting.md)
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <th markdown="span" colspan="4">Plattform-Erweiterungen (das sind Plugins, die i.d.R. keine eigenständige Anwendung darstellen sondern andere Plugins um Features erweitern</th>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">jameica.ical</td>
 <td markdown="span" style="text-align:center"></td>
 <td markdown="span" style="text-align:left">Exportiert Termine aus Hibiscus und JVerein im Icalendar-Format</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/jameica/extensions.php) [Download](https://www.willuhn.de/products/jameica/download_ext.php#nightly) [Installation](support/install/jameica.ical.md)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">jameica.messaging</td>
 <td markdown="span" style="text-align:center"></td>
 <td markdown="span" style="text-align:left">Archivierungs-Framework</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/jameica/extensions.php#jameica.messaging) [Download](https://www.willuhn.de/products/jameica/download_ext.php#nightly) [Installation](support/install/index.md#installation_zusaetzlicher_plugins)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">jameica.sensors</td>
 <td markdown="span" style="text-align:center"></td>
 <td markdown="span" style="text-align:left">Monitoring-Framework zur Überwachung von Messwerten</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/jameica/extensions.php#jameica.sensors) [Download](https://www.willuhn.de/products/jameica/download_ext.php#nightly) [Installation](https://github.com/willuhn/jameica.sensors/blob/master/build/README.TXT)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">jameica.webadmin</td>
 <td markdown="span" style="text-align:center"></td>
 <td markdown="span" style="text-align:left">Web-Frontend für Jameica</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/jameica/extensions.php#jameica.webadmin) [Download](https://www.willuhn.de/products/jameica/download_ext.php#nightly) [Installation](support/install/index.md#installation_zusaetzlicher_plugins) [REST-Services](plugin/webadmin/rest.md)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">jameica.soap</td>
 <td markdown="span">jameica.webadmin</td>
 <td markdown="span" style="text-align:left">SOAP-Connector für Jameica</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/jameica/extensions.php#jameica.soap) [Download](https://www.willuhn.de/products/jameica/download_ext.php#nightly) [Installation](support/install/index.md#installation_zusaetzlicher_plugins)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">jameica.xmlrpc</td>
 <td markdown="span" style="text-align:left">jameica.webadmin</td>
 <td markdown="span" style="text-align:left">XML-RPC-Connector für Jameica</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/jameica/extensions.php#jameica.xmlrpc) [Download](https://www.willuhn.de/products/jameica/download_ext.php#nightly) [Installation](support/install/index.md#installation_zusaetzlicher_plugins)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">hibiscus.xmlrpc</td>
 <td markdown="span">jameica.webadmin, jameica.xmlrpc, hibiscus</td>
 <td markdown="span">XML-RPC-Connector für Hibiscus</td>
 <td markdown="span">[Homepage](https://www.willuhn.de/products/hibiscus) [Download](https://www.willuhn.de/products/hibiscus/download_ext.php#nightly) [Installation](support/install/index.md#installation_zusaetzlicher_plugins)</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">hibiscus.soap</td>
 <td markdown="span">jameica.webadmin, jameica.soap, hibiscus</td>
 <td markdown="span">SOAP-Connector für Hibiscus</td>

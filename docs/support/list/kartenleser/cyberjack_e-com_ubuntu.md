@@ -56,20 +56,20 @@ zur Sicherheit einmal neustarten und Karte in das Lesegerät einlegen
 
 Eigenschaften des Chipkartenlesers (DDV):
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span" style="text-align:left">Port des Lesers</td>
 <td markdown="span">COM/USB</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">CTAPI Treiber</td>
 <td markdown="span">/usr/local/lib/libpcsc-ctapi-wrapper.so.0.3</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Index des Lesers</td>
 <td markdown="span">0</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Index des HBCI Zugangs</td>
 <td markdown="span">1</td>
 </tr>

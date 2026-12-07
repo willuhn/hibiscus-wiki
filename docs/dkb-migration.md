@@ -6,13 +6,13 @@ title: "DKB - Umstellung auf neue Server-URL"
 
 Die DKB änderte die am Wochenende 23./24.11.2024 die URL des Bank-Servers.
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span">Bisherige Adresse</td>
 <td markdown="span">banking-dkb.s-fints-pt-dkb.de/fints30</td>
 <td markdown="span">Endgültig abgeschaltet: 30. September 2025</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span">Neue Adresse</td>
 <td markdown="span" colspan="2">**fints.dkb.de/fints**</td>
 </tr>

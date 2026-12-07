@@ -26,16 +26,16 @@ Wenn schon eine vorherige Version installiert ist, dann lösche einfach den bish
 
 Starte Jameica mit ...
 
-<table>
-<tr>
+<table markdown>
+<tr markdown>
 <td markdown="span" style="text-align:left">Linux</td>
 <td markdown="span" style="text-align:left">./jameica.sh</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Windows</td>
 <td markdown="span">jameica-win64.exe</td>
 </tr>
-<tr>
+<tr markdown>
 <td markdown="span" style="text-align:left">Apple OS X</td>
 <td markdown="span" style="text-align:left">Doppelklick auf das Jameica-Symbol</td>
 </tr>

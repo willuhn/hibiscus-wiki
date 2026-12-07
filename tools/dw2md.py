@@ -648,9 +648,9 @@ class Page:
                 lines.append("| " + " | ".join(cell(c) for c in row) + " |")
             return "\n".join(lines)
 
-        out = ["<table>"]
+        out = ["<table markdown>"]
         for row in grid:
-            out.append("<tr>")
+            out.append("<tr markdown>")
             for c in row:
                 if c["span"]:
                     continue
@@ -805,7 +805,7 @@ def main():
             if child.name in keep:
                 continue
             shutil.rmtree(child) if child.is_dir() else child.unlink()
-    docs.mkdir(exist_ok=True)
+    docs.mkdir(parents=True, exist_ok=True)
 
     for pid, src in wiki.pages.items():
         page = Page(wiki, pid)
