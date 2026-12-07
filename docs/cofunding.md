@@ -1,0 +1,1 @@
+Seite gelöscht. Das Cofunding-Prinzip hat - zumindest über diese Wiki-Seite hier - überhaupt nichts gebracht. Hin und wieder wurde zwar ein neuer Wunsch hinzugefügt, eine relevante Anzahl Unterstützer konnte jedoch nicht gefunden werden. Mal schauen, vielleicht gibts irgendwann ja was neues ;)

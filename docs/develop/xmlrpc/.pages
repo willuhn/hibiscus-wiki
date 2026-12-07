@@ -1,0 +1,10 @@
+title: "Tutorial: Auf Hibiscus via XML-RPC zugreifen"
+nav:
+  - index.md
+  - init.md
+  - address.md
+  - konto.md
+  - umsatz.md
+  - einzelauftrag.md
+  - sammelauftrag.md
+  - ...

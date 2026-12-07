@@ -1,0 +1,27 @@
+nav:
+  - index.md
+  - handbuch
+  - support
+  - Versionen:
+    - hibiscus_2.12.md
+    - hibiscus_2.10.md
+    - hibiscus_2.8.md
+    - hibiscus_2.6.md
+    - hibiscus_2.4.md
+    - hibiscus_2.2.md
+    - hibiscus_2.0.md
+    - hibiscus_1.12.md
+    - hibiscus_1.11.md
+    - hibiscus_1.10.md
+    - hibiscus_1.9.md
+    - hibiscus_1.8.md
+  - Hinweise und Umstellungen:
+    - vop.md
+    - psd2.md
+    - dkb-migration.md
+    - atruvia-migration.md
+    - raiffeisenbank-oldenburg.md
+    - haspa-migration.md
+    - spk-fints3.md
+  - develop
+  - ...

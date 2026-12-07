@@ -1,0 +1,9 @@
+/* Tabellen aus dem alten Wiki: Zellen oben ausrichten, Bilder nicht über den Rand laufen lassen */
+.md-typeset table:not([class]) td,
+.md-typeset table:not([class]) th {
+  vertical-align: top;
+}
+.md-typeset img {
+  max-width: 100%;
+  height: auto;
+}

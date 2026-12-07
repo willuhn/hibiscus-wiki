@@ -1,0 +1,13 @@
+Seiten: 147, Medien: 393, Redirect-Einträge: 174 Seiten / 393 Medien
+Nicht übernommen: playground:playground, wiki:dokuwiki, wiki:syntax, wiki:welcome
+
+Links auf nicht existierende Seiten (im alten Wiki ebenfalls rot):
+  develop:extensions  <- develop:plugin.xml
+  develop:servermode  <- develop:plugin.xml
+  handbuch:setup:ddv  <- handbuch, handbuch:setup
+  handbuch:sonstiges:installation_portable_unter_windows  <- handbuch
+
+Fehlende Mediendateien:
+  support:transferwise:transferwise-07.png  <- support:hibiscus.transferwise
+
+Sonstige Hinweise:

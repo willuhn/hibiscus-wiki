@@ -1,0 +1,19 @@
+title: "Hibiscus Benutzer-Handbuch"
+nav:
+  - index.md
+  - konventionen.md
+  - einleitung.md
+  - sonstiges
+  - erster_start.md
+  - setup
+  - konten.md
+  - umsaetze.md
+  - kategorien.md
+  - konto-umsaetze-importieren-wiso-mein-geld.md
+  - kontoauszug.md
+  - adressbuch.md
+  - nachrichten.md
+  - zahlung
+  - auswertung
+  - einstellungen
+  - ...

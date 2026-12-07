@@ -1,0 +1,4 @@
+# Alles, was es unter /wiki/ nicht (mehr) gibt, landet ebenfalls im Redirect-Skript
+DirectoryIndex doku.php
+ErrorDocument 404 /wiki/_redirect.php
+Options -Indexes

@@ -1,0 +1,10 @@
+title: "Zahlungsverkehr"
+nav:
+  - index.md
+  - ueberweisung.md
+  - lastschrift.md
+  - sammelueberweisung.md
+  - sammellastschrift.md
+  - dauerauftrag.md
+  - sepaueberweisung.md
+  - ...
