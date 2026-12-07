@@ -1,8 +1,8 @@
 site_name: Jameica/Hibiscus Wiki
 site_url: https://wiki.willuhn.de/
 site_description: Dokumentation, Handbuch und FAQ zu Jameica und Hibiscus
-repo_url: https://github.com/willuhn/hibiscus-wiki
-repo_name: willuhn/hibiscus-wiki
+repo_url: https://github.com/willuhn/hibiscus-docs
+repo_name: willuhn/hibiscus-docs
 edit_uri: edit/main/docs/
 
 theme:
