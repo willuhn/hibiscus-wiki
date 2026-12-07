@@ -1,4 +1,63 @@
-/* Tabellen aus dem alten Wiki: Zellen oben ausrichten, Bilder nicht über den Rand laufen lassen */
+/* ------------------------------------------------------------------------
+ * Farben und Schrift passend zu www.willuhn.de
+ *   Navy (Kopfzeile/Footer)  #0a1628
+ *   Orange (Akzent)          #e84200 -> #fb8c2b
+ *   Blau (Links)             #1d5bbf
+ * ---------------------------------------------------------------------- */
+:root {
+  --md-primary-fg-color:        #0a1628;
+  --md-primary-fg-color--light: #1f4f94;
+  --md-primary-fg-color--dark:  #050b14;
+  --md-primary-bg-color:        #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+
+  --md-accent-fg-color:              #f26b1d;
+  --md-accent-fg-color--transparent: rgba(242, 107, 29, 0.1);
+
+  --md-text-font: Inter, "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system,
+                  BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --md-code-font: ui-monospace, "Cascadia Code", "Segoe UI Mono", Consolas, Menlo, monospace;
+}
+
+/* Hell: Links im Blau der Website */
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #1d5bbf;
+  --md-default-bg-color: #ffffff;
+}
+
+/* Dunkel: Hintergrund im Navy-Ton der Website, Links aufgehellt */
+[data-md-color-scheme="slate"] {
+  --md-hue: 215;
+  --md-default-bg-color: #0f1b2e;
+  --md-typeset-a-color: #7aa7f0;
+}
+
+/* Kopfzeile und Footer wie auf der Website */
+.md-header,
+.md-tabs {
+  background-color: #0a1628;
+}
+.md-footer,
+.md-footer-meta {
+  background-color: #0a1628;
+}
+
+/* Logo etwas größer als das Standard-Icon */
+.md-header__button.md-logo img {
+  height: 1.8rem;
+  width: auto;
+}
+
+/* Akzentfarbe beim Überfahren von Links */
+.md-typeset a:hover,
+.md-typeset a:focus {
+  color: var(--md-accent-fg-color);
+}
+
+/* ------------------------------------------------------------------------
+ * Tabellen aus dem alten Wiki: Zellen oben ausrichten,
+ * Bilder nicht über den Rand laufen lassen
+ * ---------------------------------------------------------------------- */
 .md-typeset table:not([class]) td,
 .md-typeset table:not([class]) th {
   vertical-align: top;

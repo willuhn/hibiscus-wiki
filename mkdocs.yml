@@ -19,16 +19,23 @@ theme:
     - content.action.edit
     - content.code.copy
     - toc.follow
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  # Keine Google Fonts laden (Datenschutz); Schrift kommt aus extra.css
+  font: false
+  # Farben wie www.willuhn.de, definiert in stylesheets/extra.css
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Dunkles Design
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Helles Design
